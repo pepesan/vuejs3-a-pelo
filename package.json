@@ -1,0 +1,11 @@
+{
+  "name": "vue3-sin-vite",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve load -l 3002"
+  },
+  "dependencies": {
+    "vue": "^3.5.32"
+  }
+}

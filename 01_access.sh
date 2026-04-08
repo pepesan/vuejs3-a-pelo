@@ -1,4 +1,4 @@
 #!/bin/bash
 
-npx serve src -l 3001
+open http://localhost:3001
 

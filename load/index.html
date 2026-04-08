@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Vue 3 sin Vite</title>
+</head>
+<body>
+<div id="app"></div>
+
+<script type="module">
+    import { createApp, ref } from '/lib/vue.esm-browser.js'
+
+    const App = {
+        setup() {
+            const message = ref('Hola Vue 3')
+            const count = ref(0)
+            return { message, count }
+        },
+        template: `<h1>{{ message }}</h1>
+        <button @click="count++">Clicks: {{ count }}</button>`
+    }
+
+    createApp(App).mount('#app')
+</script>
+</body>
+</html>
